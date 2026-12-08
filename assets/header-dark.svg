@@ -1,0 +1,15 @@
+<svg width="960" height="260" viewBox="0 0 960 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="260" fill="#0F1115"/>
+  <rect x="0.5" y="0.5" width="959" height="259" stroke="#2A2E36"/>
+
+  <text x="40" y="46" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.4" fill="#7E786C">01 — PROFILE</text>
+  <text x="920" y="46" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.4" fill="#7E786C">LONDON · 51.5072° N / 0.1276° W</text>
+  <line x1="40" y1="68" x2="920" y2="68" stroke="#2A2E36"/>
+
+  <text x="40" y="146" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="46" font-weight="600" letter-spacing="7" fill="#F2EFE7">JESSE WILSON</text>
+  <text x="41" y="182" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A9A49A">Product architecture · Software engineering · Interactive 3D</text>
+
+  <line x1="40" y1="216" x2="920" y2="216" stroke="#2A2E36"/>
+  <text x="40" y="240" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.4" fill="#7E786C">INDEPENDENT · UNITED KINGDOM</text>
+  <text x="920" y="240" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.4" fill="#7E786C">PRODUCT · SYSTEMS · INTERFACE</text>
+</svg>

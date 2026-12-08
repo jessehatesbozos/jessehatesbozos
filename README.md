@@ -1,54 +1,47 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Jesse Wilson — Product architecture, software engineering, interactive 3D" width="100%">
+  </picture>
+</p>
 
-# Jesse Wilson
+<p align="center">
+  <a href="https://www.linkedin.com/in/u1tramode">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="https://x.com/u1tramode">X</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@u1traMAXLive">YOUTUBE</a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@u1tramode">TIKTOK</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/u1tramode/">INSTAGRAM</a> &nbsp;·&nbsp;
+  <a href="https://www.twine.net/jessewilsonstudio">TWINE</a> &nbsp;·&nbsp;
+  <a href="https://jessehatesbozos.github.io/">PORTFOLIO</a>
+</p>
 
-**Product Architecture · Software Engineering · Interactive 3D · Creative Direction**
+### 01 — Practice
 
-London, United Kingdom
+Independent product engineer working across interface, data and 3D. I take systems that are difficult to see — industrial equipment, spatial evidence, ontology and relational models — and make them inspectable in a browser, holding the data model to the same standard as the visuals.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jessehatesbozos.github.io-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://jessehatesbozos.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-u1tramode-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/u1tramode)
-[![X](https://img.shields.io/badge/X-@u1tramode-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/u1tramode)
-[![YouTube](https://img.shields.io/badge/YouTube-@u1traMAXLive-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@u1traMAXLive)
-[![TikTok](https://img.shields.io/badge/TikTok-@u1tramode-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@u1tramode)
-[![Instagram](https://img.shields.io/badge/Instagram-u1tramode-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/u1tramode/)
-[![Twine](https://img.shields.io/badge/Twine-jessewilsonstudio-FF4C4C?style=flat-square&logo=twine&logoColor=white)](https://www.twine.net/jessewilsonstudio)
+### 02 — Selected Work
 
-</div>
+| | Work | Year | Stack |
+|---|---|---|---|
+| 01 | **[Autoweigh 12](https://autoweigh-12-studio-preview.netlify.app/)** · [product-page mockup](https://autoweigh-12-studio-preview.netlify.app/product-page-mockup.html) — interactive industrial combination-weighing study | 2026 | TypeScript · Three.js · Vite |
+| 02 | **[CIVIX](https://github.com/jessehatesbozos/civix)** — purpose-driven geospatial evidence demonstration *(bundled records synthetic)* | 2026 | TypeScript |
+| 03 | **[PAEIO](https://github.com/jessehatesbozos/paeio-fractal-interface)** — recursive interface and visual-model experiments | 2026 | TypeScript |
+| 04 | **[Portfolio](https://jessehatesbozos.github.io/)** — project write-ups, capabilities and CV | 2026 | HTML · CSS |
 
----
+Autoweigh 12 runs six feed belts, six upper holding boxes and twelve weigh pans with component inspection, plus a deterministic 4,095-combination selection engine verified against an independent recursive reference implementation.
 
-I build browser-based product visualisations, evidence-led interfaces and AI-assisted engineering workflows — from Three.js/WebGL applications and typed data models to Python automation and creative direction for original media.
+<sub>*Independent concept study and simulated engineering demonstration; not manufacturer-approved or physically validated.*</sub>
 
-My work sits between engineering and presentation: making complex systems inspectable, defensible and genuinely usable, with the same standard applied to the code, the data model and the story around it.
+### 03 — Capabilities
 
-### Flagship Technical Demonstration
+| Discipline | Practice |
+|---|---|
+| Interface & Visualisation | WebGL · Three.js · Blender · GLB pipelines · interaction design |
+| Software | TypeScript · React · Vite · Python automation · REST APIs · SQL |
+| Data & AI | RAG architectures · LLM evaluation · ontology & relational modelling · multi-agent workflows |
+| Direction | Format architecture · documentary direction · cross-platform distribution |
 
-**Autoweigh 12 — Interactive Industrial Combination-Weighing Study**
-
-[Live 3D Application](https://autoweigh-12-studio-preview.netlify.app/) · [Product-Page Integration Mockup](https://autoweigh-12-studio-preview.netlify.app/product-page-mockup.html)
-
-Browser-based 3D visualiser (TypeScript, React, Vite, WebGL/Three.js, Blender/GLB) with 6 feed belts, 6 upper holding boxes, 12 weigh pans, component inspection, and a deterministic 4,095-combination selection engine verified against an independent recursive reference implementation.
-
-*Independent concept study and simulated engineering demonstration; not manufacturer-approved or physically validated.*
-
-### Selected Repositories
-
-| Repository | Focus | Stack |
-|---|---|---|
-| [industrial-visualisation-studio](https://github.com/jessehatesbozos/industrial-visualisation-studio) | Interactive 3D industrial equipment and combination-weighing study | TypeScript · Three.js · Vite |
-| [civix](https://github.com/jessehatesbozos/civix) | Purpose-driven geospatial evidence demonstration *(bundled records synthetic)* | TypeScript |
-| [paeio-fractal-interface](https://github.com/jessehatesbozos/paeio-fractal-interface) | Recursive interface and visual-model experiments | TypeScript |
-| [jessehatesbozos.github.io](https://github.com/jessehatesbozos/jessehatesbozos.github.io) | Portfolio and project write-ups | HTML · CSS |
-
-### Core Capabilities
-
-- **Interactive 3D & Product Visualisation** — WebGL, Three.js, Blender, browser-based industrial and technical demos
-- **Web & Software Engineering** — React, TypeScript, Vite, Python automation, REST APIs, SQL, JSON Schema validation
-- **AI-Assisted Engineering & Data** — RAG architectures, LLM evaluation, multi-agent workflows, ontology and relational modelling
-- **Creative Direction** — format architecture, documentary direction and cross-platform distribution
-
-### Verified Qualifications (Nov 2026)
+### 04 — Credentials
 
 | Credential | Issuer | Verification |
 |---|---|---|
@@ -57,16 +50,14 @@ Browser-based 3D visualiser (TypeScript, React, Vite, WebGL/Three.js, Blender/GL
 | Cybersecurity Architecture | IBM SkillsBuild | [Verify](https://www.credly.com/badges/714cfe00-364c-4fa5-9873-db4bec26bf20) |
 | Make Agentic AI Work for You | IBM SkillsBuild | [Verify](https://www.credly.com/badges/d553e14a-6b86-4f0d-b1cd-d20dac4b9707) |
 | Retrieval-Augmented Generation for Enhanced AI Outputs | IBM SkillsBuild | [Verify](https://www.credly.com/badges/c4616fbd-6dd1-439d-9d3d-70952947134e) |
-| Academy Accreditation — Generative AI Fundamentals | Databricks | [Verify](https://credentials.databricks.com/2f2c9c9d-9352-4d24-9c9e-2385aedd8d71) |
-| Academy Accreditation — Databricks Fundamentals | Databricks | [Verify](https://credentials.databricks.com/e01184d3-acd5-4f8d-8eaa-301c31f3c214) |
-| Academy Accreditation — AI Agent Fundamentals | Databricks | [Verify](https://credentials.databricks.com/115a3e69-cdf9-4209-8d19-755f0cadbb4d) |
+| Generative AI Fundamentals | Databricks | [Verify](https://credentials.databricks.com/2f2c9c9d-9352-4d24-9c9e-2385aedd8d71) |
+| Databricks Fundamentals | Databricks | [Verify](https://credentials.databricks.com/e01184d3-acd5-4f8d-8eaa-301c31f3c214) |
+| AI Agent Fundamentals | Databricks | [Verify](https://credentials.databricks.com/115a3e69-cdf9-4209-8d19-755f0cadbb4d) |
 | MySQL HeatWave Explorer | Oracle University | [Curriculum](https://mylearn.oracle.com/ou/learning-path/mysql-heatwave-explorer/100210) |
 | MySQL Explorer | Oracle University | [Curriculum](https://learn.oracle.com/ols/learning-path/mysql-explorer/132718/79674) |
 
 ---
 
-<div align="center">
-
-**Direct enquiries** · [jessmichaelwilson@gmail.com](mailto:jessmichaelwilson@gmail.com) · [jessehatesbozos.github.io](https://jessehatesbozos.github.io/)
-
-</div>
+<p align="center">
+  <sub>London, United Kingdom · Direct enquiries — <a href="mailto:jessmichaelwilson@gmail.com">jessmichaelwilson@gmail.com</a></sub>
+</p>
